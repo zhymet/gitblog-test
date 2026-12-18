@@ -4,7 +4,7 @@ brief: List of supported GitBlog markdown features.
 hidden: false
 ---
 GitBlog supports GitHub flavoured markdown and syntax highlighting for code blocks.
-
+Chnages from GitHub!
 Current Features:
 - Headings
 - Text Formatting
